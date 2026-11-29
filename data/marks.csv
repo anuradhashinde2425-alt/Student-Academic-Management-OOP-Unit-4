@@ -1,0 +1,31 @@
+roll_number,subject_code,subject_name,marks_obtained,max_marks
+STU201,SUB-DS,Data Structures,88.0,100.0
+STU201,SUB-DM,Database Management,91.0,100.0
+STU201,SUB-OOP,Object Oriented Programming,94.0,100.0
+STU201,SUB-OS,Operating Systems,86.0,100.0
+STU201,SUB-SE,Software Engineering,90.0,100.0
+STU202,SUB-DS,Data Structures,78.0,100.0
+STU202,SUB-DM,Database Management,81.0,100.0
+STU202,SUB-OOP,Object Oriented Programming,84.0,100.0
+STU202,SUB-OS,Operating Systems,79.0,100.0
+STU202,SUB-SE,Software Engineering,83.0,100.0
+STU203,SUB-DS,Data Structures,86.0,100.0
+STU203,SUB-DM,Database Management,89.0,100.0
+STU203,SUB-OOP,Object Oriented Programming,92.0,100.0
+STU203,SUB-OS,Operating Systems,84.0,100.0
+STU203,SUB-SE,Software Engineering,88.0,100.0
+STU204,SUB-DS,Data Structures,48.0,100.0
+STU204,SUB-DM,Database Management,52.0,100.0
+STU204,SUB-OOP,Object Oriented Programming,54.0,100.0
+STU204,SUB-OS,Operating Systems,49.0,100.0
+STU204,SUB-SE,Software Engineering,51.0,100.0
+STU205,SUB-DS,Data Structures,60.0,100.0
+STU205,SUB-DM,Database Management,64.0,100.0
+STU205,SUB-OOP,Object Oriented Programming,68.0,100.0
+STU205,SUB-OS,Operating Systems,62.0,100.0
+STU205,SUB-SE,Software Engineering,66.0,100.0
+STU206,SUB-DS,Data Structures,72.0,100.0
+STU206,SUB-DM,Database Management,76.0,100.0
+STU206,SUB-OOP,Object Oriented Programming,79.0,100.0
+STU206,SUB-OS,Operating Systems,74.0,100.0
+STU206,SUB-SE,Software Engineering,77.0,100.0

@@ -1,0 +1,15 @@
+==============================================================================
+             OBJECT-ORIENTED CLASS ACADEMIC PERFORMANCE REPORT
+==============================================================================
+Total Students : 6 | Evaluated: 6 | Class Average: 74.83%
+Top Performer  : Ananya Deshpande (STU201) - 89.80%
+------------------------------------------------------------------------------
+Rank  Roll No    Name                 Program           Avg% Grade           
+------------------------------------------------------------------------------
+1     STU201     Ananya Deshpande     Undergraduate    89.80 A               
+2     STU203     Pranav Kulkarni      Postgraduate     87.80 A+ (Distinction)
+3     STU202     Siddharth Nair       Undergraduate    81.00 A               
+4     STU206     Tanvi Patil          Undergraduate    75.60 B+              
+5     STU205     Raghav Joshi         Undergraduate    64.00 B               
+6     STU204     Ishita Verma         Postgraduate     50.80 C               
+==============================================================================

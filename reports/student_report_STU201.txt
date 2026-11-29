@@ -1,0 +1,21 @@
+======================================================================
+           STUDENT ACADEMIC REPORT (UNDERGRADUATE STUDENT)
+======================================================================
+Roll Number : STU201
+Name        : Ananya Deshpande
+Department  : Computer Science
+Program     : Undergraduate (Semester 4)
+----------------------------------------------------------------------
+#    Code       Subject                         Score    Max     Status
+------------------------------------------------------------------------
+1    SUB-DS     Data Structures                 88.00    100       PASS
+2    SUB-DM     Database Management             91.00    100       PASS
+3    SUB-OOP    Object Oriented Programming     94.00    100       PASS
+4    SUB-OS     Operating Systems               86.00    100       PASS
+5    SUB-SE     Software Engineering            90.00    100       PASS
+----------------------------------------------------------------------
+Average Score : 89.80%
+Letter Grade  : A
+Pass Threshold: 40% (PASS)
+Attendance [STU201]: 57/60 (95.00% - Eligible)
+======================================================================

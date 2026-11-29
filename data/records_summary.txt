@@ -1,0 +1,17 @@
+STUDENT ACADEMIC RECORDS TEXT LEDGER
+==============================================================================
+Total Records: 6
+------------------------------------------------------------------------------
+STU201 | Ananya Deshpande | Computer Science | Undergraduate (Sem 4) | Avg: 89.80% (A) | Attendance: 95.00% (Eligible)
+    Marks: Data Structures=88.0, Database Management=91.0, Object Oriented Programming=94.0, Operating Systems=86.0, Software Engineering=90.0
+STU202 | Siddharth Nair | Information Technology | Undergraduate (Sem 4) | Avg: 81.00% (A) | Attendance: 85.00% (Eligible)
+    Marks: Data Structures=78.0, Database Management=81.0, Object Oriented Programming=84.0, Operating Systems=79.0, Software Engineering=83.0
+STU203 | Pranav Kulkarni | Data Science | Postgraduate (Sem 2) | Avg: 87.80% (A+ (Distinction)) | Attendance: 91.67% (Eligible)
+    Marks: Data Structures=86.0, Database Management=89.0, Object Oriented Programming=92.0, Operating Systems=84.0, Software Engineering=88.0
+STU204 | Ishita Verma | Computer Science | Postgraduate (Sem 2) | Avg: 50.80% (C) | Attendance: 70.00% (Warning)
+    Marks: Data Structures=48.0, Database Management=52.0, Object Oriented Programming=54.0, Operating Systems=49.0, Software Engineering=51.0
+STU205 | Raghav Joshi | Electronics | Undergraduate (Sem 3) | Avg: 64.00% (B) | Attendance: 60.00% (Shortage)
+    Marks: Data Structures=60.0, Database Management=64.0, Object Oriented Programming=68.0, Operating Systems=62.0, Software Engineering=66.0
+STU206 | Tanvi Patil | Data Science | Undergraduate (Sem 3) | Avg: 75.60% (B+) | Attendance: 80.00% (Eligible)
+    Marks: Data Structures=72.0, Database Management=76.0, Object Oriented Programming=79.0, Operating Systems=74.0, Software Engineering=77.0
+==============================================================================

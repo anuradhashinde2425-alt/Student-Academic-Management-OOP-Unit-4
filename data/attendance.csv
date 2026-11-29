@@ -1,0 +1,7 @@
+roll_number,attended_classes,total_classes,attendance_percentage,status
+STU201,57,60,95.0,Eligible
+STU202,51,60,85.0,Eligible
+STU203,55,60,91.67,Eligible
+STU204,42,60,70.0,Warning
+STU205,36,60,60.0,Shortage
+STU206,48,60,80.0,Eligible
